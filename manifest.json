@@ -1,0 +1,20 @@
+{
+  "name": "MapGo",
+  "short_name": "MGO",
+  "start_url": "/home.html",
+  "display": "standalone",
+  "background_color": "#8d448d",
+  "theme_color": "#8d448d",
+  "icons": [
+    {
+      "src": "MAPGO.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "MAPGO1.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

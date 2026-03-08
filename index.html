@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>MapGO</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="manifest" href="manifest.json">
+
+    <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css">
+
+</head>
+<body>
+<header>MapGO</header>
+<div class="container">
+    <div id="map" style="height:500px;"></div>
+    <div class="controls">
+        <input type="text" id="start" placeholder="Enter Starting Location">
+        <input type="text" id="end" placeholder="Enter Destination">
+
+        <div class="buttons">
+            <button onclick="findRoute()">Show Route</button>
+        </div>
+
+    </div>
+
+</div>
+<script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>
